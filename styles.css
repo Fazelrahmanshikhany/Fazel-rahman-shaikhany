@@ -1,261 +1,98 @@
 
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
+  margin: 0;
   font-family: Tahoma, Arial, sans-serif;
-  background: #f5f7fb;
-  color: #263247;
+  background: #f5f3ef;
+  color: #222;
   line-height: 1.9;
 }
 
 .container {
   width: 90%;
-  max-width: 1150px;
+  max-width: 1100px;
   margin: auto;
 }
 
 .site-header {
-  background: #10233f;
+  background: #171717;
   color: white;
-  padding: 18px 0;
-}
-
-.header-content {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-.logo {
-  color: #d9b56d;
-  font-size: 22px;
-  font-weight: bold;
-  text-decoration: none;
-  letter-spacing: 1px;
-}
-
-.main-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 22px;
-}
-
-.main-nav a {
-  color: white;
-  text-decoration: none;
-  font-size: 14px;
-  transition: color 0.3s;
-}
-
-.main-nav a:hover {
-  color: #d9b56d;
-}
-
-.hero {
-  background: linear-gradient(135deg, #10233f, #1d426c);
-  color: white;
-  padding: 100px 0;
+  padding: 22px 0;
   text-align: center;
 }
 
-.welcome {
-  color: #e2c17f;
-  margin-bottom: 15px;
-  font-size: 16px;
+.logo {
+  color: #d8b66d;
+  font-size: 25px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 2px;
+}
+
+.hero {
+  background: linear-gradient(135deg, #171717, #55504a);
+  color: white;
+  text-align: center;
+  padding: 75px 15px;
 }
 
 .hero h1 {
-  font-size: 42px;
-  line-height: 1.5;
-  margin-bottom: 20px;
+  font-size: 34px;
 }
 
 .hero h1 span {
   display: block;
-  color: #e2c17f;
+  color: #e1bd72;
 }
 
 .hero-description {
-  max-width: 700px;
-  margin: 0 auto 30px;
-  color: #e5eaf2;
-}
-
-.main-button,
-.product-button {
-  display: inline-block;
-  background: #d9b56d;
-  color: #10233f;
-  text-decoration: none;
-  padding: 11px 25px;
-  border-radius: 6px;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-.main-button:hover,
-.product-button:hover {
-  background: #f0d59b;
-  transform: translateY(-2px);
+  max-width: 650px;
+  margin: 20px auto;
 }
 
 .section {
-  padding: 75px 0;
+  padding: 55px 15px;
   text-align: center;
 }
 
 .section h2 {
-  color: #10233f;
-  font-size: 30px;
-  margin-bottom: 20px;
+  color: #9a7438;
 }
 
-.about {
-  background: white;
+.main-button {
+  display: inline-block;
+  background: #b18b4c;
+  color: white;
+  text-decoration: none;
+  padding: 11px 25px;
+  border-radius: 8px;
+  margin: 8px;
 }
 
-.about p {
-  max-width: 800px;
-  margin: 12px auto;
-  color: #596579;
-}
-
-.offers {
-  background: #f5f7fb;
-}
-
-.section-description {
-  color: #68758a;
-  margin-bottom: 35px;
-}
-
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  margin-top: 35px;
-}
-
-.product-card {
-  background: white;
-  padding: 30px 22px;
-  border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(16, 35, 63, 0.07);
-  transition: 0.3s;
-}
-
-.product-card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 10px 28px rgba(16, 35, 63, 0.12);
-}
-
-.product-icon {
-  font-size: 42px;
-  margin-bottom: 15px;
-}
-
-.product-card h3 {
-  color: #10233f;
-  margin-bottom: 12px;
-}
-
-.product-card p {
-  color: #68758a;
-  margin-bottom: 22px;
-  font-size: 14px;
-}
-
-.affiliate-note {
-  margin-top: 35px;
-  padding: 15px;
-  background: #fff9eb;
-  border-right: 4px solid #d9b56d;
-  border-radius: 6px;
-  color: #66532e;
-  font-size: 13px;
-}
-
-.trust {
-  background: white;
-}
-
-.trust-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  margin-top: 30px;
-}
-
-.trust-grid div {
-  padding: 25px;
-  background: #f5f7fb;
-  border-radius: 10px;
-}
-
-.trust-grid h3 {
-  color: #b58b42;
-  margin-bottom: 10px;
-}
-
-.trust-grid p {
-  color: #68758a;
+.main-button:hover {
+  background: #8c682f;
 }
 
 .contact {
-  background: #eef2f8;
-}
-
-.contact p {
-  color: #596579;
-  margin: 10px auto;
+  background: #eae5db;
 }
 
 .site-footer {
-  background: #10233f;
-  color: #dce4ef;
+  background: #171717;
+  color: white;
   text-align: center;
-  padding: 30px 0;
-  font-size: 13px;
+  padding: 25px;
 }
 
-.site-footer p {
-  margin: 5px 0;
-}
-
-@media (max-width: 768px) {
-  .header-content {
-    flex-direction: column;
-  }
-
-  .main-nav {
-    justify-content: center;
-    gap: 12px;
-  }
-
-  .hero {
-    padding: 70px 0;
-  }
-
+@media (max-width: 600px) {
   .hero h1 {
-    font-size: 30px;
+    font-size: 25px;
   }
 
-  .product-grid,
-  .trust-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .section {
-    padding: 55px 0;
+  .logo {
+    font-size: 20px;
   }
 }
