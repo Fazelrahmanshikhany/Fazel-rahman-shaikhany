@@ -1,4 +1,5 @@
 JavaScript
+
 document.addEventListener("DOMContentLoaded", function () {
   const year = document.getElementById("year");
 
@@ -12,6 +13,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
     document.querySelectorAll("[data-fa][data-en]").forEach(function (item) {
       item.textContent = item.getAttribute("data-" + language);
+    });
+
+    document.querySelectorAll("[data-language]").forEach(function (button) {
+      button.classList.toggle(
+        "active",
+        button.getAttribute("data-language") === language
+      );
     });
   }
 
