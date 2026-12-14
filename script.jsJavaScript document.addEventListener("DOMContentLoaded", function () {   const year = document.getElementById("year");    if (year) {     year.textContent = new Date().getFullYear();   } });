@@ -1,1 +1,25 @@
+JavaScript
+document.addEventListener("DOMContentLoaded", function () {
+  const year = document.getElementById("year");
 
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
+
+  function setLanguage(language) {
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === "fa" ? "rtl" : "ltr";
+
+    document.querySelectorAll("[data-fa][data-en]").forEach(function (item) {
+      item.textContent = item.getAttribute("data-" + language);
+    });
+  }
+
+  document.querySelectorAll("[data-language]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      setLanguage(button.getAttribute("data-language"));
+    });
+  });
+
+  setLanguage("fa");
+});
