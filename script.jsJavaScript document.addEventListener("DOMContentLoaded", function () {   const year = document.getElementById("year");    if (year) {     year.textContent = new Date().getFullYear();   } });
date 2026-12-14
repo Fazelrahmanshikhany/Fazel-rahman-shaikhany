@@ -1,26 +1,30 @@
-JavaScript
 
 document.addEventListener("DOMContentLoaded", function () {
-  const year = document.getElementById("year");
 
-  if (year) {
-    year.textContent = new Date().getFullYear();
+  // نمایش سال جاری در پایین سایت
+  const yearElement = document.getElementById("year");
+
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
   }
 
-  function setLanguage(language) {
-    document.documentElement.lang = language;
-    document.documentElement.dir = language === "fa" ? "rtl" : "ltr";
+  // حرکت نرم بین بخش‌های سایت
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener("click", function (event) {
+      const targetId = link.getAttribute("href");
 
-    document.querySelectorAll("[data-fa][data-en]").forEach(function (item) {
-      item.textContent = item.getAttribute("data-" + language);
-    });
-  }
+      if (targetId && targetId.length > 1) {
+        const target = document.querySelector(targetId);
 
-  document.querySelectorAll("[data-language]").forEach(function (button) {
-    button.addEventListener("click", function () {
-      setLanguage(button.getAttribute("data-language"));
+        if (target) {
+          event.preventDefault();
+          target.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+          });
+        }
+      }
     });
   });
 
-  setLanguage("fa");
 });
